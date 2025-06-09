@@ -1,0 +1,6 @@
+Template for using Java 11+ HttpClient
+
+1. Build HttpClient
+2. Prepare HttpRequest
+3. Send Request
+4. Handle Response

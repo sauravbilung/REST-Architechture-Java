@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1420e385-5bd5-4fc5-9d92-1960e2179c0d" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/../.classpath" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.project" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.settings/org.eclipse.core.resources.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.settings/org.eclipse.jdt.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../.settings/org.eclipse.m2e.core.prefs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../application.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/GetApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/PostApp.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/Utilities/DataExtractorForGetRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/Utilities/DataExtractorForPostRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/Utilities/GetRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/Utilities/PostRequest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/model/Employee.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/main/java/com/Test/model/PostResponse.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../src/test/java/com/Test/AppTest.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/GetApp.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/PostApp.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/Utilities/DataExtractorForGetRequest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/Utilities/DataExtractorForPostRequest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/Utilities/GetRequest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/Utilities/PostRequest.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/model/Employee.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/classes/com/Test/model/PostResponse.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../target/test-classes/com/Test/AppTest.class" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 0
+}]]></component>
+  <component name="ProjectId" id="2yBWMj5H7CZdzaEyKE204iaEVV6" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "rest-java-17-new",
+    "kotlin-language-version-configured": "true"
+  }
+}]]></component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1420e385-5bd5-4fc5-9d92-1960e2179c0d" name="Changes" comment="" />
+      <created>1749308401362</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1749308401362</updated>
+    </task>
+    <servers />
+  </component>
+</project>
